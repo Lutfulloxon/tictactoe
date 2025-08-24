@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/drawable_lock_background.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/drawable/lock_background.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/drawable_ic_lock.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/drawable_input_background.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/drawable/input_background.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/xml_data_extraction_rules.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/drawable_button_background.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/xml_device_admin.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/xml/device_admin.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/xml_backup_rules.xml.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.ultimate.screenlock.app-debug-33:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.ultimate.screenlock.app-main-35:/mipmap-hdpi/ic_launcher.png"
+    }
+]

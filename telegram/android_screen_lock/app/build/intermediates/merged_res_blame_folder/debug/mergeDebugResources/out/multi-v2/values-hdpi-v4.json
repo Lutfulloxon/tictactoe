@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.ultimate.screenlock.app-mergeDebugResources-31:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\salda\\.gradle\\caches\\8.9\\transforms\\82bf2a8ede2889f0d82ab3e05de5ae2f\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

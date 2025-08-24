@@ -1,0 +1,431 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:2:1-105:12
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:2:1-105:12
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:2:1-105:12
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:2:1-105:12
+MERGED from [androidx.databinding:viewbinding:8.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\9d38d61d875625f7640984247806ee49\transformed\viewbinding-8.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\salda\.gradle\caches\8.9\transforms\77ddcd1e6a935ded029c5bb517a8ab55\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\salda\.gradle\caches\8.9\transforms\d873c3982939b6968456b97ff600feed\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\a55bf3516686dac83d18ff84d08e99ed\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\82bf2a8ede2889f0d82ab3e05de5ae2f\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b1e52080f38427a8680ee5c9db19070\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\da3d38145706a7e22313ab03f2101e54\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\salda\.gradle\caches\8.9\transforms\355bb3970dfb111af65a5d56986e39fe\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\salda\.gradle\caches\8.9\transforms\7c015025e24cebd99495d936a6f094c5\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba5cc1e814ff016c7446ea657922e678\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\a01bdbeb68757884a1db834bbe2635fb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\58e4153e7df2d921ba1642c43cd243d7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\a263f82fa8517dc097efa2b932969290\transformed\transition-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\39960c2559873b7ace77033b2ec5de2b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\0bd3950ee0c72411a5aaed8b00e6720e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\7ce45bbdb78488779abfeb885440fda2\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\ef67e283f9138813bf78f6a5f707d4ac\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\00a5297c4ac030fa315bc042b34aade4\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\aff86ceeb021c613bdd4ec90e2ab6fd8\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\87ab7ba3d72a0d6ae0c7f4026d27f5ac\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\salda\.gradle\caches\8.9\transforms\4cb7d22a54cf2104fbcf4958905bb67c\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\bb8b070be4b50ca50a307c9aabed7958\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\6e271c5034047d35ad4658a4d57c6527\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\5b6094effd8a446a21df130a3b3818f3\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\ffa39a46a75ef916c1f9930d98db2e97\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\acc0ad7699b60cf0f09dfb233ee5ba7f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\2cb14d2f80311500a62e52ac657a5742\transformed\lifecycle-service-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\533e0bd7360caf6946560ccdaa9a9146\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\52029a4c249c884ebc4e5b658f50720b\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\365c5793fb67cb7a63e4dd5413200949\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\42b95e6f90d5fff177a2e0ba631ba835\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\fca1e9cd3a22cc8a7b4e425ed4e20c9a\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\18dd8e6266683d0e12671836d54035f3\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\926bea438ac30ddb6dc5fc28fd24b986\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\b9732a55141508cf2c83e00343d48c61\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\ab1b735504fc7503bbe4b35eb535f246\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b81561c610ebac5d2cece49f62c7045\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\27de2be4e1a00fc0f99d7ba651c3a107\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\541a1822ab136ce674b3c7250eff66b8\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:8:5-78
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:8:22-75
+uses-permission#android.permission.BIND_DEVICE_ADMIN
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:11:5-76
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:11:22-73
+uses-permission#android.permission.DISABLE_KEYGUARD
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:14:5-75
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:14:22-72
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:15:5-68
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:15:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:18:5-81
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:18:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:21:5-77
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:21:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:22:5-93
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:22:22-90
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:25:5-73
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:25:22-70
+uses-permission#android.permission.WRITE_SECURE_SETTINGS
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:26:5-27:47
+	tools:ignore
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:27:9-44
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:26:22-77
+uses-permission#android.permission.LOCK_TASK
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:30:5-68
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:30:22-65
+uses-permission#android.permission.QUERY_ALL_PACKAGES
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:33:5-77
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:33:22-74
+application
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:35:5-103:19
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:35:5-103:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\salda\.gradle\caches\8.9\transforms\77ddcd1e6a935ded029c5bb517a8ab55\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\salda\.gradle\caches\8.9\transforms\77ddcd1e6a935ded029c5bb517a8ab55\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\salda\.gradle\caches\8.9\transforms\d873c3982939b6968456b97ff600feed\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\salda\.gradle\caches\8.9\transforms\d873c3982939b6968456b97ff600feed\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\926bea438ac30ddb6dc5fc28fd24b986\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\926bea438ac30ddb6dc5fc28fd24b986\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:41:9-35
+	android:label
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:40:9-41
+	android:fullBackupContent
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:38:9-54
+	tools:targetApi
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:43:9-29
+	android:icon
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:39:9-43
+	android:allowBackup
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:36:9-35
+	android:theme
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:42:9-56
+	android:dataExtractionRules
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:37:9-65
+activity#com.ultimate.screenlock.MainActivity
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:46:9-63:20
+	android:screenOrientation
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:50:13-49
+	android:launchMode
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:49:13-44
+	android:exported
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:48:13-36
+	android:theme
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:51:13-52
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:47:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:52:13-55:29
+	android:priority
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:52:28-51
+action#android.intent.action.MAIN
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:17-69
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:54:17-77
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:54:27-74
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.DEFAULT+category:name:android.intent.category.HOME
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:58:13-62:29
+	android:priority
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:58:28-51
+category#android.intent.category.HOME
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:60:17-73
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:60:27-70
+category#android.intent.category.DEFAULT
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:61:17-76
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:61:27-73
+receiver#com.ultimate.screenlock.DeviceAdminReceiver
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:66:9-76:20
+	android:exported
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:68:13-36
+	android:permission
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:69:13-70
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:67:13-48
+meta-data#android.app.device_admin
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:70:13-72:56
+	android:resource
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:72:17-53
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:71:17-56
+intent-filter#action:name:android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:73:13-75:29
+action#android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:74:17-82
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:74:25-79
+receiver#com.ultimate.screenlock.BootReceiver
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:79:9-88:20
+	android:exported
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:81:13-36
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:80:13-41
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.MY_PACKAGE_REPLACED+action:name:android.intent.action.PACKAGE_REPLACED+data:scheme:package
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:82:13-87:29
+	android:priority
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:82:28-51
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:83:17-79
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:83:25-76
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:84:17-84
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:84:25-81
+action#android.intent.action.PACKAGE_REPLACED
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:85:17-81
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:85:25-78
+data
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:86:17-50
+	android:scheme
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:86:23-47
+service#com.ultimate.screenlock.LockService
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:91:9-95:62
+	android:enabled
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:93:13-35
+	android:exported
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:94:13-37
+	android:foregroundServiceType
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:95:13-59
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:92:13-40
+service#com.ultimate.screenlock.OverlayService
+ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:98:9-101:40
+	android:enabled
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:100:13-35
+	android:exported
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:101:13-37
+	android:name
+		ADDED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:99:13-43
+uses-sdk
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\9d38d61d875625f7640984247806ee49\transformed\viewbinding-8.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\9d38d61d875625f7640984247806ee49\transformed\viewbinding-8.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\salda\.gradle\caches\8.9\transforms\77ddcd1e6a935ded029c5bb517a8ab55\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\salda\.gradle\caches\8.9\transforms\77ddcd1e6a935ded029c5bb517a8ab55\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\salda\.gradle\caches\8.9\transforms\d873c3982939b6968456b97ff600feed\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\salda\.gradle\caches\8.9\transforms\d873c3982939b6968456b97ff600feed\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\a55bf3516686dac83d18ff84d08e99ed\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\a55bf3516686dac83d18ff84d08e99ed\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\82bf2a8ede2889f0d82ab3e05de5ae2f\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\salda\.gradle\caches\8.9\transforms\82bf2a8ede2889f0d82ab3e05de5ae2f\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b1e52080f38427a8680ee5c9db19070\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b1e52080f38427a8680ee5c9db19070\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\da3d38145706a7e22313ab03f2101e54\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\da3d38145706a7e22313ab03f2101e54\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\salda\.gradle\caches\8.9\transforms\355bb3970dfb111af65a5d56986e39fe\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\salda\.gradle\caches\8.9\transforms\355bb3970dfb111af65a5d56986e39fe\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\salda\.gradle\caches\8.9\transforms\7c015025e24cebd99495d936a6f094c5\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\salda\.gradle\caches\8.9\transforms\7c015025e24cebd99495d936a6f094c5\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba5cc1e814ff016c7446ea657922e678\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba5cc1e814ff016c7446ea657922e678\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\a01bdbeb68757884a1db834bbe2635fb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\a01bdbeb68757884a1db834bbe2635fb\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\58e4153e7df2d921ba1642c43cd243d7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\58e4153e7df2d921ba1642c43cd243d7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\a263f82fa8517dc097efa2b932969290\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\a263f82fa8517dc097efa2b932969290\transformed\transition-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\39960c2559873b7ace77033b2ec5de2b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\39960c2559873b7ace77033b2ec5de2b\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\0bd3950ee0c72411a5aaed8b00e6720e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\0bd3950ee0c72411a5aaed8b00e6720e\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\7ce45bbdb78488779abfeb885440fda2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\7ce45bbdb78488779abfeb885440fda2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\ef67e283f9138813bf78f6a5f707d4ac\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\ef67e283f9138813bf78f6a5f707d4ac\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\00a5297c4ac030fa315bc042b34aade4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\00a5297c4ac030fa315bc042b34aade4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\aff86ceeb021c613bdd4ec90e2ab6fd8\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\aff86ceeb021c613bdd4ec90e2ab6fd8\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\87ab7ba3d72a0d6ae0c7f4026d27f5ac\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\salda\.gradle\caches\8.9\transforms\87ab7ba3d72a0d6ae0c7f4026d27f5ac\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\salda\.gradle\caches\8.9\transforms\4cb7d22a54cf2104fbcf4958905bb67c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\salda\.gradle\caches\8.9\transforms\4cb7d22a54cf2104fbcf4958905bb67c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\bb8b070be4b50ca50a307c9aabed7958\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\bb8b070be4b50ca50a307c9aabed7958\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\6e271c5034047d35ad4658a4d57c6527\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\6e271c5034047d35ad4658a4d57c6527\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\5b6094effd8a446a21df130a3b3818f3\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\5b6094effd8a446a21df130a3b3818f3\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\ffa39a46a75ef916c1f9930d98db2e97\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\ffa39a46a75ef916c1f9930d98db2e97\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\acc0ad7699b60cf0f09dfb233ee5ba7f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\acc0ad7699b60cf0f09dfb233ee5ba7f\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\2cb14d2f80311500a62e52ac657a5742\transformed\lifecycle-service-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\2cb14d2f80311500a62e52ac657a5742\transformed\lifecycle-service-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\533e0bd7360caf6946560ccdaa9a9146\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\533e0bd7360caf6946560ccdaa9a9146\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\52029a4c249c884ebc4e5b658f50720b\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\52029a4c249c884ebc4e5b658f50720b\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\365c5793fb67cb7a63e4dd5413200949\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\365c5793fb67cb7a63e4dd5413200949\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\42b95e6f90d5fff177a2e0ba631ba835\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\42b95e6f90d5fff177a2e0ba631ba835\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\fca1e9cd3a22cc8a7b4e425ed4e20c9a\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\fca1e9cd3a22cc8a7b4e425ed4e20c9a\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\18dd8e6266683d0e12671836d54035f3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\18dd8e6266683d0e12671836d54035f3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\926bea438ac30ddb6dc5fc28fd24b986\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\926bea438ac30ddb6dc5fc28fd24b986\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\b9732a55141508cf2c83e00343d48c61\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\b9732a55141508cf2c83e00343d48c61\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\ab1b735504fc7503bbe4b35eb535f246\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\ab1b735504fc7503bbe4b35eb535f246\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b81561c610ebac5d2cece49f62c7045\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\1b81561c610ebac5d2cece49f62c7045\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\27de2be4e1a00fc0f99d7ba651c3a107\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\27de2be4e1a00fc0f99d7ba651c3a107\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\541a1822ab136ce674b3c7250eff66b8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\salda\.gradle\caches\8.9\transforms\541a1822ab136ce674b3c7250eff66b8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\salda\.gradle\caches\8.9\transforms\ba9e7890cb8da58e0be197a724895d2f\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.ultimate.screenlock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.ultimate.screenlock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

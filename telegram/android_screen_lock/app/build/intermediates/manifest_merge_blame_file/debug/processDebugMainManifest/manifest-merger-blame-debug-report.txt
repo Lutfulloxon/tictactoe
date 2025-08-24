@@ -1,0 +1,276 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ultimate.screenlock"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- HAQIQIY SCREEN LOCK UCHUN KERAKLI RUXSATLAR -->
+12
+13
+14    <!-- System overlay uchun -->
+15    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+15-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:8:5-78
+15-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:8:22-75
+16
+17    <!-- Device admin uchun -->
+18    <uses-permission android:name="android.permission.BIND_DEVICE_ADMIN" />
+18-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:11:5-76
+18-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:11:22-73
+19
+20    <!-- Screen lock uchun -->
+21    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+21-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:14:5-75
+21-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:14:22-72
+22    <uses-permission android:name="android.permission.WAKE_LOCK" />
+22-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:15:5-68
+22-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:15:22-65
+23
+24    <!-- Boot receiver uchun -->
+25    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+25-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:18:5-81
+25-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:18:22-78
+26
+27    <!-- Foreground service uchun -->
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+28-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:21:5-77
+28-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:21:22-74
+29    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+29-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:22:5-93
+29-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:22:22-90
+30
+31    <!-- System settings o'zgartirish uchun -->
+32    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+32-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:25:5-73
+32-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:25:22-70
+33    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+33-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:26:5-27:47
+33-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:26:22-77
+34
+35    <!-- Kiosk mode uchun -->
+36    <uses-permission android:name="android.permission.LOCK_TASK" />
+36-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:30:5-68
+36-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:30:22-65
+37
+38    <!-- Package management uchun -->
+39    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+39-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:33:5-77
+39-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:33:22-74
+40
+41    <permission
+41-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+42        android:name="com.ultimate.screenlock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+42-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+43        android:protectionLevel="signature" />
+43-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+44
+45    <uses-permission android:name="com.ultimate.screenlock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+45-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+45-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+46
+47    <application
+47-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:35:5-103:19
+48        android:allowBackup="true"
+48-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:36:9-35
+49        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+49-->[androidx.core:core:1.12.0] C:\Users\salda\.gradle\caches\8.9\transforms\afe4d1f25351edb29da54fbd60a3bcf7\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+50        android:dataExtractionRules="@xml/data_extraction_rules"
+50-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:37:9-65
+51        android:debuggable="true"
+52        android:extractNativeLibs="true"
+53        android:fullBackupContent="@xml/backup_rules"
+53-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:38:9-54
+54        android:icon="@mipmap/ic_launcher"
+54-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:39:9-43
+55        android:label="@string/app_name"
+55-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:40:9-41
+56        android:supportsRtl="true"
+56-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:41:9-35
+57        android:theme="@style/Theme.UltimateScreenLock" >
+57-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:42:9-56
+58
+59        <!-- MAIN ACTIVITY - Lock Screen -->
+60        <activity
+60-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:46:9-63:20
+61            android:name="com.ultimate.screenlock.MainActivity"
+61-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:47:13-41
+62            android:exported="true"
+62-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:48:13-36
+63            android:launchMode="singleTask"
+63-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:49:13-44
+64            android:screenOrientation="portrait"
+64-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:50:13-49
+65            android:theme="@style/Theme.FullScreen" >
+65-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:51:13-52
+66            <intent-filter android:priority="1000" >
+66-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:52:13-55:29
+66-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:52:28-51
+67                <action android:name="android.intent.action.MAIN" />
+67-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:17-69
+67-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:25-66
+68
+69                <category android:name="android.intent.category.LAUNCHER" />
+69-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:54:17-77
+69-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:54:27-74
+70            </intent-filter>
+71
+72            <!-- HOME LAUNCHER SIFATIDA ISHLASH -->
+73            <intent-filter android:priority="1000" >
+73-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:58:13-62:29
+73-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:58:28-51
+74                <action android:name="android.intent.action.MAIN" />
+74-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:17-69
+74-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:53:25-66
+75
+76                <category android:name="android.intent.category.HOME" />
+76-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:60:17-73
+76-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:60:27-70
+77                <category android:name="android.intent.category.DEFAULT" />
+77-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:61:17-76
+77-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:61:27-73
+78            </intent-filter>
+79        </activity>
+80
+81        <!-- DEVICE ADMIN RECEIVER -->
+82        <receiver
+82-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:66:9-76:20
+83            android:name="com.ultimate.screenlock.DeviceAdminReceiver"
+83-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:67:13-48
+84            android:exported="true"
+84-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:68:13-36
+85            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+85-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:69:13-70
+86            <meta-data
+86-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:70:13-72:56
+87                android:name="android.app.device_admin"
+87-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:71:17-56
+88                android:resource="@xml/device_admin" />
+88-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:72:17-53
+89
+90            <intent-filter>
+90-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:73:13-75:29
+91                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+91-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:74:17-82
+91-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:74:25-79
+92            </intent-filter>
+93        </receiver>
+94
+95        <!-- BOOT RECEIVER -->
+96        <receiver
+96-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:79:9-88:20
+97            android:name="com.ultimate.screenlock.BootReceiver"
+97-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:80:13-41
+98            android:exported="true" >
+98-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:81:13-36
+99            <intent-filter android:priority="1000" >
+99-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:82:13-87:29
+99-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:82:28-51
+100                <action android:name="android.intent.action.BOOT_COMPLETED" />
+100-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:83:17-79
+100-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:83:25-76
+101                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+101-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:84:17-84
+101-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:84:25-81
+102                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+102-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:85:17-81
+102-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:85:25-78
+103
+104                <data android:scheme="package" />
+104-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:86:17-50
+104-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:86:23-47
+105            </intent-filter>
+106        </receiver>
+107
+108        <!-- LOCK SERVICE -->
+109        <service
+109-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:91:9-95:62
+110            android:name="com.ultimate.screenlock.LockService"
+110-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:92:13-40
+111            android:enabled="true"
+111-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:93:13-35
+112            android:exported="false"
+112-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:94:13-37
+113            android:foregroundServiceType="systemExempted" />
+113-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:95:13-59
+114
+115        <!-- OVERLAY SERVICE -->
+116        <service
+116-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:98:9-101:40
+117            android:name="com.ultimate.screenlock.OverlayService"
+117-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:99:13-43
+118            android:enabled="true"
+118-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:100:13-35
+119            android:exported="false" />
+119-->D:\FLUTTER\telegram\android_screen_lock\app\src\main\AndroidManifest.xml:101:13-37
+120
+121        <provider
+121-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+122            android:name="androidx.startup.InitializationProvider"
+122-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+123            android:authorities="com.ultimate.screenlock.androidx-startup"
+123-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+124            android:exported="false" >
+124-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+125            <meta-data
+125-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+126                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+126-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+127                android:value="androidx.startup" />
+127-->[androidx.emoji2:emoji2:1.2.0] C:\Users\salda\.gradle\caches\8.9\transforms\0b06624728cc32657cf7ef882aad7380\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+128            <meta-data
+128-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+129                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+129-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+130                android:value="androidx.startup" />
+130-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\salda\.gradle\caches\8.9\transforms\cefb8e7c73fb8e2659350ee06ce08c95\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+131            <meta-data
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+132                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+133                android:value="androidx.startup" />
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+134        </provider>
+135
+136        <receiver
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+137            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+138            android:directBootAware="false"
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+139            android:enabled="true"
+139-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+140            android:exported="true"
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+141            android:permission="android.permission.DUMP" >
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+142            <intent-filter>
+142-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+143                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+144            </intent-filter>
+145            <intent-filter>
+145-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+146                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+147            </intent-filter>
+148            <intent-filter>
+148-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+149                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+149-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+150            </intent-filter>
+151            <intent-filter>
+151-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+152                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+152-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+152-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\salda\.gradle\caches\8.9\transforms\694325fa31816c225b78f2587296e51d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+153            </intent-filter>
+154        </receiver>
+155    </application>
+156
+157</manifest>

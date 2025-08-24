@@ -1,0 +1,3 @@
+com.ultimate.screenlock.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
